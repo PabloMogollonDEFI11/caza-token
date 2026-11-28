@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-11-20 18:47:16",
+  "updated_at": "2026-11-28 22:54:38",
   "delay_min": 12,
   "detections": [
+    {
+      "ts": "2026-11-28 22:41:56",
+      "nombre": "KarenBench",
+      "simbolo": "KarenBench"
+    },
     {
       "ts": "2026-11-20 18:35:02",
       "nombre": "DAY AFTER THE HACK",
@@ -246,11 +251,6 @@
       "ts": "2026-10-27 03:02:13",
       "nombre": "SLOW CLAP",
       "simbolo": "CLAP"
-    },
-    {
-      "ts": "2026-10-26 23:59:17",
-      "nombre": "Amazon.com, Inc.",
-      "simbolo": "AMAZON"
     }
   ]
 }
