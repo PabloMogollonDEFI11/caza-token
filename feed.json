@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-12-03 22:28:43",
+  "updated_at": "2026-12-03 23:44:52",
   "delay_min": 12,
   "detections": [
+    {
+      "ts": "2026-12-03 23:32:47",
+      "nombre": "Goy Capital Markets",
+      "simbolo": "GCM"
+    },
     {
       "ts": "2026-12-03 22:16:15",
       "nombre": "Quantum Solana",
@@ -246,11 +251,6 @@
       "ts": "2026-10-27 16:09:46",
       "nombre": "Maxxing",
       "simbolo": "Maxxing"
-    },
-    {
-      "ts": "2026-10-27 13:25:19",
-      "nombre": "anti doomerism",
-      "simbolo": "a/doom"
     }
   ]
 }
