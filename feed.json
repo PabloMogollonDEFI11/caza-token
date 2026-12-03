@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-12-01 18:44:12",
+  "updated_at": "2026-12-03 19:24:31",
   "delay_min": 12,
   "detections": [
+    {
+      "ts": "2026-12-03 19:12:14",
+      "nombre": "Post-quantum money",
+      "simbolo": "PQM"
+    },
     {
       "ts": "2026-12-01 18:32:12",
       "nombre": "The Dark Age",
@@ -246,11 +251,6 @@
       "ts": "2026-10-27 08:26:19",
       "nombre": "wienercoin",
       "simbolo": "wiener"
-    },
-    {
-      "ts": "2026-10-27 07:20:32",
-      "nombre": "Lumina",
-      "simbolo": "LUMINA"
     }
   ]
 }
