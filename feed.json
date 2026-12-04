@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-12-04 04:08:02",
+  "updated_at": "2026-12-04 17:37:07",
   "delay_min": 12,
   "detections": [
+    {
+      "ts": "2026-12-04 17:24:23",
+      "nombre": "The Trencher",
+      "simbolo": "Trencher"
+    },
     {
       "ts": "2026-12-04 03:55:07",
       "nombre": "Levers and Chests",
@@ -246,11 +251,6 @@
       "ts": "2026-10-27 17:13:02",
       "nombre": "GTA6ALLIGATOR",
       "simbolo": "MACCA"
-    },
-    {
-      "ts": "2026-10-27 16:22:57",
-      "nombre": "The Dancing Doge",
-      "simbolo": "NAGI"
     }
   ]
 }
