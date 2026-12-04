@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-12-03 23:44:52",
+  "updated_at": "2026-12-04 04:08:02",
   "delay_min": 12,
   "detections": [
+    {
+      "ts": "2026-12-04 03:55:07",
+      "nombre": "Levers and Chests",
+      "simbolo": "LAC"
+    },
     {
       "ts": "2026-12-03 23:32:47",
       "nombre": "Goy Capital Markets",
@@ -246,11 +251,6 @@
       "ts": "2026-10-27 16:22:57",
       "nombre": "The Dancing Doge",
       "simbolo": "NAGI"
-    },
-    {
-      "ts": "2026-10-27 16:09:46",
-      "nombre": "Maxxing",
-      "simbolo": "Maxxing"
     }
   ]
 }
