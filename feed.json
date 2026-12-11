@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-12-06 20:19:03",
+  "updated_at": "2026-12-11 07:56:47",
   "delay_min": 12,
   "detections": [
+    {
+      "ts": "2026-12-11 07:44:35",
+      "nombre": "RESET",
+      "simbolo": "RESET"
+    },
     {
       "ts": "2026-12-06 20:06:29",
       "nombre": "QUANTUM SAFE BITCOIN",
@@ -246,11 +251,6 @@
       "ts": "2026-10-27 20:22:41",
       "nombre": "Null and Vole",
       "simbolo": "NULLVOLE"
-    },
-    {
-      "ts": "2026-10-27 19:23:41",
-      "nombre": "GigaGarden",
-      "simbolo": "$GIGR"
     }
   ]
 }
