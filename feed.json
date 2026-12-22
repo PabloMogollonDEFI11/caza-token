@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-12-20 22:42:30",
+  "updated_at": "2026-12-22 16:15:56",
   "delay_min": 12,
   "detections": [
+    {
+      "ts": "2026-12-22 16:03:13",
+      "nombre": "Kestrel",
+      "simbolo": "KESTREL"
+    },
     {
       "ts": "2026-12-20 22:29:47",
       "nombre": "Autism Coin",
@@ -246,11 +251,6 @@
       "ts": "2026-11-03 15:30:57",
       "nombre": "Pirate Shop Token",
       "simbolo": "PIRATE"
-    },
-    {
-      "ts": "2026-11-03 15:30:56",
-      "nombre": "ビワくん",
-      "simbolo": "Biwa"
     }
   ]
 }
